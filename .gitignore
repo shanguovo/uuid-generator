@@ -1,0 +1,6 @@
+uuid-generator/frontend/node_modules/
+uuid-generator/frontend/dist/
+uuid-generator/build/bin/
+
+.DS_Store
+Thumbs.db
